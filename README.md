@@ -1,3 +1,19 @@
+# MacOSOrange
+
+Experimental Orange Pi 5 (Rockchip RK3588S) platform research, forked from [Pectin](https://github.com/Cosmo/pectin).
+
+**Status: pre-boot research. Orange Pi 5 is not supported by the current installer. Do not flash Pectin images onto an Orange Pi.** The inherited Raspberry Pi documentation follows below and describes upstream hardware only.
+
+- [Development roadmap and acceptance gates](docs/macosorange-roadmap.md)
+- [RK3588S development branch](https://github.com/lume-cyber/MacOSOrange/tree/feature/rk3588-bringup)
+- [Upstream Orange Pi discussion](https://github.com/Cosmo/pectin/issues/50)
+
+First objective: establish a verified hardware baseline and independent UART-visible ARM64 bring-up. Accelerated Mali graphics, storage and desktop integration are subsequent milestones. Preserve upstream attribution, license terms and existing Raspberry Pi support. No Apple OS images, firmware or proprietary binaries are distributed here.
+
+---
+
+## Upstream Pectin documentation
+
 <h1 align="center">
   <a href="assets/pectin.svg#gh-light-mode-only"><img src="assets/pectin-black.svg" alt="pectin" width="216"></a>
   <a href="assets/pectin.svg#gh-dark-mode-only"><img src="assets/pectin-white.svg" alt="pectin" width="216"></a>
